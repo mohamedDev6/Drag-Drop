@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #928cff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    gap: 40px;
+}
+
+/* Input Container */
+.inputs {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    width: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h2 {
+    font-size: 32px;
+    text-align: center;
+}
+
+.data {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    width: 80%;
+}
+
+.data input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background-color: #928cff;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+button:hover {
+    background-color: #7a6de0;
+}
+
+/* Output Container */
+.list {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.box {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+.item {
+    background-color: #928cff;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 6px 0;
+    cursor: pointer;
+    color: #fff;
+}
+
+.item:hover {
+    background-color: #7a6de0;
+}
